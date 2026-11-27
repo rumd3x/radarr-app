@@ -13,6 +13,7 @@ Operational notes. This app was cloned from `sonarr-app` (the reference implemen
 
 ## Release / Google Play
 - Same Jenkins pipeline and credentials as the sibling apps (`jenkins-app-release/release.groovy`): signing via `android/key.properties`, version bump through `./gradlew updateVersion`, publish with the Gradle Play Publisher plugin. Listing texts: `android/app/src/main/play/listings/en-US/`. Graphics: `python3 scripts/generate_play_assets.py` (needs Pillow).
+- Keep the public support email and website in `android/app/src/main/play/contact-email.txt` and `contact-website.txt`. Jenkins checks for a nonblank email before building when listing sync runs.
 - Play Console "App access": no login exists; instruct reviewers to tap **Try demo** on the Setup screen.
 
 ## Screenshots (manual)
