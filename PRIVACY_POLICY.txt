@@ -1,6 +1,6 @@
 PRIVACY POLICY - Radarr (unofficial) for Android
 Package: com.rumd3x.radarr
-Last updated: 2026-11-16
+Last updated: 2026-11-28
 
 1. ABOUT THIS APP
 
@@ -44,10 +44,14 @@ often reached over a local network. If you use HTTP outside a trusted
 network, your data may be visible to others on that network. We recommend
 HTTPS whenever possible.
 
+When you tap a release info link, the app passes the URL supplied by Radarr
+to your browser without adding the Radarr API key or request headers. The
+browser connects to the destination under its own privacy settings.
+
 5. DEMO MODE
 
-Demo mode uses built-in sample data. In demo mode no data is sent to any
-server and no network connection to a Radarr server is made.
+Demo mode serves built-in sample data on your device. If you tap the
+sample release info link, your browser opens example.com.
 
 6. PERMISSIONS
 

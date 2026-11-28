@@ -4,7 +4,7 @@ Navigation: bottom bar with **Movies · Calendar · Activity · Wanted · More**
 
 ## Setup / Connection (`setup_screen.dart`)
 - Radarr logo header, primary URL, secondary URL (fallback), API key (hidden, toggle visibility). URLs are normalized and validated.
-- **Try demo** button: runs the whole app against the built-in fake Radarr (`services/demo_client.dart`). No network or credentials; edits stay in memory. "Disconnect & clear data" leaves demo mode.
+- **Try demo** button: runs the whole app against the built-in fake Radarr (`services/demo_client.dart`). Demo API requests run locally without credentials. Edits stay in memory. "Disconnect & clear data" leaves demo mode.
 - Connection test (`GET /system/status`) before saving. Reused (editing mode) from More → Connection settings.
 
 ## Movies (`movies_screen.dart`)
@@ -26,6 +26,8 @@ Three tabs; the app-bar menu has **Refresh & scan** and **Delete movie** (option
 
 ## Manual search (`manual_search_screen.dart`)
 - Starts only when the user taps "Search indexers". Lists releases with quality, size, age, indexer, seeders/leechers or usenet, languages, custom-format score and rejection reasons. Rejected releases are hidden by default (toggle); grabbing one asks for confirmation.
+- **Order by** defaults to Radarr order. Sort the visible releases by age (newest or oldest), size (largest or smallest), most seeders, highest custom format score, or title (A–Z). Ties keep Radarr order.
+- The browser button opens the release information page when Radarr supplies an HTTP or HTTPS `infoUrl`.
 - Runs in `AppState` (survives leaving the screen); 5 min timeout. The search icon on Wanted shows a spinner/badge.
 - `GET /release?movieId=`, `POST /release`
 

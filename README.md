@@ -29,7 +29,7 @@
 | Area | What you can do |
 |---|---|
 | **Movies** | Poster grid/list, filters, search, download status per movie |
-| **Movie detail** | Overview, release dates, file info, monitor toggle, automatic search, refresh, delete, per-movie history, manual (interactive) search with long-running background queries |
+| **Movie detail** | Overview, release dates, file info, monitor toggle, automatic search, refresh, delete, per-movie history, manual search with background queries, sortable releases and browser links |
 | **Add movie** | Lookup by title, `tmdb:ID` or `imdb:ttID`; pick root folder, quality profile, minimum availability and monitor mode |
 | **Calendar** | Month grid with cinema, digital and physical releases per day |
 | **Activity** | Live download queue (remove/blocklist, badge with the item count on the nav bar), manual import for downloads waiting for user action, and history |
